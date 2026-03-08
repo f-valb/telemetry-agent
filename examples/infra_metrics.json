@@ -1,0 +1,132 @@
+{
+  "metrics": [
+    {
+      "timestamp": "2026-03-07T10:00:00Z",
+      "host": "web-prod-01",
+      "metric_name": "cpu_usage_percent",
+      "value": 45.2,
+      "unit": "%",
+      "environment": "production"
+    },
+    {
+      "timestamp": "2026-03-07T10:05:00Z",
+      "host": "web-prod-01",
+      "metric_name": "cpu_usage_percent",
+      "value": 62.8,
+      "unit": "%",
+      "environment": "production"
+    },
+    {
+      "timestamp": "2026-03-07T10:10:00Z",
+      "host": "web-prod-01",
+      "metric_name": "cpu_usage_percent",
+      "value": 78.3,
+      "unit": "%",
+      "environment": "production"
+    },
+    {
+      "timestamp": "2026-03-07T10:15:00Z",
+      "host": "web-prod-01",
+      "metric_name": "cpu_usage_percent",
+      "value": 94.7,
+      "unit": "%",
+      "environment": "production"
+    },
+    {
+      "timestamp": "2026-03-07T10:20:00Z",
+      "host": "web-prod-01",
+      "metric_name": "cpu_usage_percent",
+      "value": 98.2,
+      "unit": "%",
+      "environment": "production"
+    },
+    {
+      "timestamp": "2026-03-07T10:00:00Z",
+      "host": "web-prod-01",
+      "metric_name": "memory_usage_percent",
+      "value": 72.1,
+      "unit": "%",
+      "environment": "production"
+    },
+    {
+      "timestamp": "2026-03-07T10:10:00Z",
+      "host": "web-prod-01",
+      "metric_name": "memory_usage_percent",
+      "value": 85.4,
+      "unit": "%",
+      "environment": "production"
+    },
+    {
+      "timestamp": "2026-03-07T10:20:00Z",
+      "host": "web-prod-01",
+      "metric_name": "memory_usage_percent",
+      "value": 96.8,
+      "unit": "%",
+      "environment": "production"
+    },
+    {
+      "timestamp": "2026-03-07T10:00:00Z",
+      "host": "db-prod-01",
+      "metric_name": "disk_usage_percent",
+      "value": 88.3,
+      "unit": "%",
+      "environment": "production"
+    },
+    {
+      "timestamp": "2026-03-07T10:15:00Z",
+      "host": "db-prod-01",
+      "metric_name": "disk_usage_percent",
+      "value": 91.7,
+      "unit": "%",
+      "environment": "production"
+    },
+    {
+      "timestamp": "2026-03-07T10:00:00Z",
+      "host": "web-prod-02",
+      "metric_name": "cpu_usage_percent",
+      "value": 22.5,
+      "unit": "%",
+      "environment": "production"
+    },
+    {
+      "timestamp": "2026-03-07T10:05:00Z",
+      "host": "web-prod-02",
+      "metric_name": "cpu_usage_percent",
+      "value": 25.1,
+      "unit": "%",
+      "environment": "production"
+    },
+    {
+      "timestamp": "2026-03-07T10:10:00Z",
+      "host": "web-prod-02",
+      "metric_name": "cpu_usage_percent",
+      "value": 23.8,
+      "unit": "%",
+      "environment": "production"
+    },
+    {
+      "timestamp": "2026-03-07T10:00:00Z",
+      "host": "db-prod-01",
+      "metric_name": "cpu_usage_percent",
+      "value": 55.2,
+      "unit": "%",
+      "environment": "production"
+    },
+    {
+      "timestamp": "2026-03-07T10:10:00Z",
+      "host": "db-prod-01",
+      "metric_name": "cpu_usage_percent",
+      "value": 67.8,
+      "unit": "%",
+      "environment": "production"
+    },
+    {
+      "timestamp": "2026-03-07T10:20:00Z",
+      "host": "db-prod-01",
+      "metric_name": "cpu_usage_percent",
+      "value": 71.3,
+      "unit": "%",
+      "environment": "production"
+    }
+  ]
+}

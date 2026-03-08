@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "telemetry-agent"
+version = "0.1.0"
+description = "AI-powered telemetry analysis agent with root cause analysis"
+requires-python = ">=3.9"
+dependencies = [
+    "click>=8.1",
+    "rich>=13.0",
+    "httpx>=0.24",
+    "pandas>=1.5",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+telemetry-agent = "telemetry_agent.cli:cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]

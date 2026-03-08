@@ -1,0 +1,102 @@
+{
+  "events": [
+    {
+      "timestamp": "2026-03-07T10:08:00Z",
+      "host": "switch-core-01",
+      "event_type": "packet_loss",
+      "metric_name": "packet_loss_percent",
+      "value": 0.1,
+      "unit": "%",
+      "interface": "eth0",
+      "src_ip": "10.0.1.10",
+      "dst_ip": "10.0.2.20"
+    },
+    {
+      "timestamp": "2026-03-07T10:12:00Z",
+      "host": "switch-core-01",
+      "event_type": "packet_loss",
+      "metric_name": "packet_loss_percent",
+      "value": 3.2,
+      "unit": "%",
+      "interface": "eth0",
+      "src_ip": "10.0.1.10",
+      "dst_ip": "10.0.2.20"
+    },
+    {
+      "timestamp": "2026-03-07T10:14:00Z",
+      "host": "switch-core-01",
+      "event_type": "packet_loss",
+      "metric_name": "packet_loss_percent",
+      "value": 8.7,
+      "unit": "%",
+      "interface": "eth0",
+      "src_ip": "10.0.1.10",
+      "dst_ip": "10.0.2.20"
+    },
+    {
+      "timestamp": "2026-03-07T10:10:00Z",
+      "host": "lb-prod-01",
+      "event_type": "network_latency",
+      "metric_name": "latency_ms",
+      "value": 12,
+      "unit": "ms",
+      "protocol": "tcp",
+      "dst_ip": "10.0.1.10"
+    },
+    {
+      "timestamp": "2026-03-07T10:15:00Z",
+      "host": "lb-prod-01",
+      "event_type": "network_latency",
+      "metric_name": "latency_ms",
+      "value": 245,
+      "unit": "ms",
+      "protocol": "tcp",
+      "dst_ip": "10.0.1.10"
+    },
+    {
+      "timestamp": "2026-03-07T10:18:00Z",
+      "host": "lb-prod-01",
+      "event_type": "network_latency",
+      "metric_name": "latency_ms",
+      "value": 1850,
+      "unit": "ms",
+      "protocol": "tcp",
+      "dst_ip": "10.0.1.10"
+    },
+    {
+      "timestamp": "2026-03-07T10:05:00Z",
+      "host": "fw-edge-01",
+      "event_type": "bandwidth_utilization",
+      "metric_name": "bandwidth_usage_percent",
+      "value": 45.3,
+      "unit": "%",
+      "interface": "wan0"
+    },
+    {
+      "timestamp": "2026-03-07T10:12:00Z",
+      "host": "fw-edge-01",
+      "event_type": "bandwidth_utilization",
+      "metric_name": "bandwidth_usage_percent",
+      "value": 78.9,
+      "unit": "%",
+      "interface": "wan0"
+    },
+    {
+      "timestamp": "2026-03-07T10:16:00Z",
+      "host": "fw-edge-01",
+      "event_type": "bandwidth_utilization",
+      "metric_name": "bandwidth_usage_percent",
+      "value": 95.2,
+      "unit": "%",
+      "interface": "wan0"
+    },
+    {
+      "timestamp": "2026-03-07T10:19:00Z",
+      "host": "dns-01",
+      "event_type": "dns_resolution_failure",
+      "severity": "error",
+      "message": "DNS resolution timeout for api.payment-service.internal after 5000ms",
+      "service": "dns-resolver"
+    }
+  ]
+}

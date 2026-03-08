@@ -1,0 +1,122 @@
+{
+  "events": [
+    {
+      "timestamp": "2026-03-07T09:55:00Z",
+      "host": "web-prod-01",
+      "event_type": "auth_failure",
+      "severity": "warning",
+      "message": "Failed login attempt for user admin",
+      "source_ip": "203.0.113.42",
+      "target": "web-prod-01",
+      "service": "sshd"
+    },
+    {
+      "timestamp": "2026-03-07T09:55:03Z",
+      "host": "web-prod-01",
+      "event_type": "auth_failure",
+      "severity": "warning",
+      "message": "Failed login attempt for user root",
+      "source_ip": "203.0.113.42",
+      "target": "web-prod-01",
+      "service": "sshd"
+    },
+    {
+      "timestamp": "2026-03-07T09:55:05Z",
+      "host": "web-prod-01",
+      "event_type": "auth_failure",
+      "severity": "warning",
+      "message": "Failed login attempt for user deploy",
+      "source_ip": "203.0.113.42",
+      "target": "web-prod-01",
+      "service": "sshd"
+    },
+    {
+      "timestamp": "2026-03-07T09:55:08Z",
+      "host": "web-prod-01",
+      "event_type": "auth_failure",
+      "severity": "warning",
+      "message": "Failed login attempt for user ubuntu",
+      "source_ip": "203.0.113.42",
+      "target": "web-prod-01",
+      "service": "sshd"
+    },
+    {
+      "timestamp": "2026-03-07T09:55:10Z",
+      "host": "web-prod-01",
+      "event_type": "auth_failure",
+      "severity": "warning",
+      "message": "Failed login attempt for user admin",
+      "source_ip": "203.0.113.42",
+      "target": "web-prod-01",
+      "service": "sshd"
+    },
+    {
+      "timestamp": "2026-03-07T09:55:12Z",
+      "host": "web-prod-01",
+      "event_type": "auth_failure",
+      "severity": "warning",
+      "message": "Failed login attempt for user test",
+      "source_ip": "203.0.113.42",
+      "target": "web-prod-01",
+      "service": "sshd"
+    },
+    {
+      "timestamp": "2026-03-07T09:55:15Z",
+      "host": "web-prod-01",
+      "event_type": "auth_failure",
+      "severity": "warning",
+      "message": "Failed login attempt for user postgres",
+      "source_ip": "203.0.113.42",
+      "target": "web-prod-01",
+      "service": "sshd"
+    },
+    {
+      "timestamp": "2026-03-07T09:55:18Z",
+      "host": "web-prod-01",
+      "event_type": "auth_failure",
+      "severity": "warning",
+      "message": "Failed login attempt for user mysql",
+      "source_ip": "203.0.113.42",
+      "target": "web-prod-01",
+      "service": "sshd"
+    },
+    {
+      "timestamp": "2026-03-07T09:55:20Z",
+      "host": "web-prod-01",
+      "event_type": "auth_failure",
+      "severity": "warning",
+      "message": "Failed login attempt for user admin",
+      "source_ip": "203.0.113.42",
+      "target": "web-prod-01",
+      "service": "sshd"
+    },
+    {
+      "timestamp": "2026-03-07T09:55:23Z",
+      "host": "web-prod-01",
+      "event_type": "auth_failure",
+      "severity": "warning",
+      "message": "Failed login attempt for user operator",
+      "source_ip": "203.0.113.42",
+      "target": "web-prod-01",
+      "service": "sshd"
+    },
+    {
+      "timestamp": "2026-03-07T10:01:00Z",
+      "host": "fw-edge-01",
+      "event_type": "firewall_block",
+      "severity": "info",
+      "message": "Blocked incoming connection from 198.51.100.77:443 to 10.0.1.10:22",
+      "source_ip": "198.51.100.77",
+      "service": "iptables"
+    },
+    {
+      "timestamp": "2026-03-07T10:18:00Z",
+      "host": "web-prod-01",
+      "event_type": "vulnerability_detected",
+      "severity": "critical",
+      "message": "CVE-2026-1234: Remote code execution vulnerability in libxml2 2.9.12. CVSS 9.8. Immediate patching required.",
+      "service": "vulnerability-scanner",
+      "component": "libxml2"
+    }
+  ]
+}

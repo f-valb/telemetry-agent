@@ -1,0 +1,130 @@
+{
+  "events": [
+    {
+      "timestamp": "2026-03-07T10:05:12Z",
+      "service": "api-gateway",
+      "event_type": "http_request",
+      "method": "GET",
+      "path": "/api/v1/products",
+      "status_code": 200,
+      "response_time_ms": 45,
+      "host": "web-prod-01"
+    },
+    {
+      "timestamp": "2026-03-07T10:05:15Z",
+      "service": "api-gateway",
+      "event_type": "http_request",
+      "method": "POST",
+      "path": "/api/v1/orders",
+      "status_code": 201,
+      "response_time_ms": 120,
+      "host": "web-prod-01"
+    },
+    {
+      "timestamp": "2026-03-07T10:10:30Z",
+      "service": "api-gateway",
+      "event_type": "http_request",
+      "method": "POST",
+      "path": "/api/v1/checkout",
+      "status_code": 500,
+      "response_time_ms": 5200,
+      "host": "web-prod-01",
+      "message": "Internal Server Error: database connection pool exhausted"
+    },
+    {
+      "timestamp": "2026-03-07T10:10:45Z",
+      "service": "api-gateway",
+      "event_type": "http_request",
+      "method": "POST",
+      "path": "/api/v1/checkout",
+      "status_code": 500,
+      "response_time_ms": 8100,
+      "host": "web-prod-01",
+      "message": "Internal Server Error: database connection pool exhausted"
+    },
+    {
+      "timestamp": "2026-03-07T10:11:02Z",
+      "service": "api-gateway",
+      "event_type": "http_request",
+      "method": "GET",
+      "path": "/api/v1/products",
+      "status_code": 504,
+      "response_time_ms": 30000,
+      "host": "web-prod-01",
+      "message": "Gateway Timeout"
+    },
+    {
+      "timestamp": "2026-03-07T10:11:15Z",
+      "service": "api-gateway",
+      "event_type": "http_request",
+      "method": "POST",
+      "path": "/api/v1/checkout",
+      "status_code": 500,
+      "response_time_ms": 12300,
+      "host": "web-prod-01",
+      "message": "Internal Server Error: database connection pool exhausted"
+    },
+    {
+      "timestamp": "2026-03-07T10:12:00Z",
+      "service": "payment-service",
+      "event_type": "http_request",
+      "method": "POST",
+      "path": "/payments/process",
+      "status_code": 503,
+      "response_time_ms": 15000,
+      "host": "web-prod-01",
+      "message": "Service Unavailable: upstream connection refused"
+    },
+    {
+      "timestamp": "2026-03-07T10:12:30Z",
+      "service": "payment-service",
+      "event_type": "http_request",
+      "method": "POST",
+      "path": "/payments/process",
+      "status_code": 503,
+      "response_time_ms": 15000,
+      "host": "web-prod-01",
+      "message": "Service Unavailable: upstream connection refused"
+    },
+    {
+      "timestamp": "2026-03-07T10:06:00Z",
+      "service": "user-service",
+      "event_type": "http_request",
+      "method": "GET",
+      "path": "/api/v1/users/profile",
+      "status_code": 200,
+      "response_time_ms": 35,
+      "host": "web-prod-02"
+    },
+    {
+      "timestamp": "2026-03-07T10:07:00Z",
+      "service": "user-service",
+      "event_type": "http_request",
+      "method": "GET",
+      "path": "/api/v1/users/profile",
+      "status_code": 200,
+      "response_time_ms": 42,
+      "host": "web-prod-02"
+    },
+    {
+      "timestamp": "2026-03-07T10:13:00Z",
+      "service": "api-gateway",
+      "event_type": "http_request",
+      "method": "GET",
+      "path": "/api/v1/health",
+      "status_code": 200,
+      "response_time_ms": 2,
+      "host": "web-prod-02"
+    },
+    {
+      "timestamp": "2026-03-07T10:14:00Z",
+      "service": "inventory-service",
+      "event_type": "http_request",
+      "method": "GET",
+      "path": "/inventory/check",
+      "status_code": 200,
+      "response_time_ms": 89,
+      "host": "web-prod-01"
+    }
+  ]
+}
